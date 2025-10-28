@@ -1,0 +1,19 @@
+.rtl {
+	&.single-post {
+		.post-tags {
+			span {
+				&:before {
+					display: none;
+				}
+
+				&:after {
+					content: '\f2aa';
+					font-family: Ionicons;
+					font-size: 18px;
+					font-weight: 500;
+					margin-left: 9px;
+				}
+			}
+		}
+	}
+}

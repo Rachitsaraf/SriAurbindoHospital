@@ -1,0 +1,14 @@
+.rtl {
+	.tm-gallery-slider {
+		.lSSlideWrapper {
+			direction: ltr;
+		}
+
+		.lSAction {
+			.lSNext {
+				left: auto;
+				right: 15px;
+			}
+		}
+	}
+}

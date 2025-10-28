@@ -1,0 +1,14 @@
+.rtl {
+	.tm-testimonial {
+		&.style-2,
+		&.style-5 {
+			.swiper-custom-btn {
+				float: left;
+			}
+
+			.btn-next-slider:after {
+				left: -1px;
+			}
+		}
+	}
+}

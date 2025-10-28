@@ -1,0 +1,66 @@
+.top-bar-10 {
+	.top-bar-wrap {
+		height: 100%;
+		display: none;
+		@include media-breakpoint-up(md) {
+			display: block;
+			padding: 0 55px;
+		}
+		@include media-breakpoint-up(xl) {
+			display: flex;
+			justify-content: space-between;
+			padding: 0 85px;
+		}
+	}
+
+	.top-bar-right {
+		flex-shrink: 0;
+	}
+
+	.top-bar-text {
+		padding: 13px 0;
+
+		span {
+			margin-right: 5px;
+		}
+	}
+
+	.top-bar-info {
+		a {
+			color: inherit;
+		}
+
+		text-align: right;
+
+		.info-item {
+			padding: 15px 0;
+			margin-left: 20px;
+			padding-left: 20px;
+			border-left: 1px solid rgba(238, 238, 238, .1);
+
+			&:first-child {
+				margin-left: 0;
+				padding-left: 0;
+				border-left: 0;
+			}
+		}
+	}
+}
+
+@include media-breakpoint-down(lg) {
+	.top-bar-10 {
+		.top-bar-wrap {
+			display: block;
+		}
+
+		.top-bar-info {
+			text-align: left;
+		}
+	}
+}
+
+@include media-breakpoint-down(md) {
+	.top-bar-10 {
+		display: none;
+	}
+}

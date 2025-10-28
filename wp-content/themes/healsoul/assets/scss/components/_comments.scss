@@ -1,0 +1,316 @@
+.page-comment-form {
+	.comment-respond {
+		margin-top: 100px;
+		padding: 50px 35px;
+		box-shadow: 0 10px 30px 0 rgba(0, 0, 0, .09);
+	}
+
+	> .container > .row > .col-md-12 {
+		padding: 0;
+	}
+}
+
+.comments-area {
+	clear: both;
+}
+
+.comment-respond {
+	margin-top: 100px;
+	padding: 50px 35px;
+	box-shadow: 0 10px 30px 0 rgba(0, 0, 0, .09);
+}
+
+.comment-content a {
+	word-wrap: break-word;
+}
+
+.bypostauthor {
+	display: block;
+}
+
+.comments-title,
+.comment-reply-title {
+	display: block;
+	position: relative;
+	padding-bottom: 12px;
+	margin-bottom: 50px;
+	font-size: 26px;
+	text-align: center;
+
+	&:before {
+		content: '';
+		position: absolute;
+		bottom: 0;
+		left: 50%;
+		margin-left: -40px;
+		width: 80px;
+		height: 2px;
+		background-color: $color__primary;
+	}
+
+	small {
+		a {
+			color: $color__text-body;
+			font-weight: 500;
+			font-size: 22px;
+
+			&:hover {
+				color: $color__primary;
+			}
+
+			&:before {
+				content: ' - ';
+			}
+		}
+	}
+}
+
+.comment-notes {
+	text-align: center;
+	margin: 0;
+}
+
+.logged-in-as {
+	margin-bottom: 30px;
+}
+
+.comments-wrap {
+	padding-top: 100px;
+}
+
+.comments-title {
+	margin-bottom: 50px;
+}
+
+.comment-list {
+	margin: 0;
+	padding: 0;
+
+	.comment {
+		@extend %clearfix;
+		list-style-type: none;
+
+		+ .comment {
+			margin-top: 45px;
+			border-top: 1px solid #eee;
+			padding-top: 45px;
+		}
+	}
+
+	.pingback {
+		@extend %clearfix;
+		margin-bottom: 66px;
+		list-style-type: none;
+
+		&:last-child {
+			margin-bottom: 0;
+			padding-bottom: 0;
+			border-bottom: 0;
+		}
+
+		.comment-content {
+			margin-left: 0;
+		}
+	}
+
+	.children {
+		margin-top: 45px;
+		padding-top: 45px;
+		margin-left: 50px;
+		border-top: 1px solid #eeeeee;
+	}
+
+	.comment-header {
+		margin-bottom: 14px;
+	}
+
+	.comment-author {
+		float: left;
+
+		img {
+			border-radius: 50%;
+		}
+	}
+
+	.comment-content {
+		position: relative;
+		overflow: hidden;
+		margin-left: 100px;
+	}
+
+	.fn {
+		font-size: 16px;
+		display: inline-block;
+		margin-right: 12px;
+		margin-bottom: 0;
+
+		a {
+			font-style: inherit;
+			font-size: inherit;
+		}
+	}
+
+	.comment-datetime {
+		display: inline-block;
+		position: relative;
+		font-size: 14px;
+		line-height: 1.23;
+		color: $color__text-body;
+		padding-left: 15px;
+
+		&:before {
+			position: absolute;
+			top: 50%;
+			left: 0;
+			margin-top: -10px;
+			content: '';
+			display: inline-block;
+			width: 1px;
+			height: 20px;
+			background-color: #ddd;
+		}
+	}
+
+	.comment-actions {
+		margin-top: 18px;
+
+		a {
+			margin-right: 30px;
+			font-weight: 600;
+
+			&:before {
+				font-family: Ionicons;
+				margin-right: 10px;
+			}
+
+			&:last-child {
+				margin-right: 0;
+			}
+		}
+	}
+
+	.comment-reply-link {
+		&:before {
+			font-size: 16px;
+			content: '\f21e';
+		}
+	}
+
+	.comment-edit-link {
+		&:before {
+			content: '\f2bf';
+			font-size: 12px;
+		}
+	}
+
+	.comment-text {
+		p {
+			&:last-child {
+				margin-bottom: 0;
+			}
+		}
+	}
+
+	.comment-awaiting-messages {
+		display: block;
+	}
+
+	.comment-respond {
+		margin-top: 30px;
+	}
+}
+
+.comment-form {
+	label {
+		display: block;
+		font-weight: 600;
+		margin-bottom: 13px;
+	}
+
+	textarea {
+		height: 136px;
+	}
+
+	input[type='text'],
+	input[type='email'],
+	input[type='submit'] {
+		width: 100%;
+	}
+
+	.comment-form-author,
+	.comment-form-email,
+	.comment-form-url,
+	.comment-form-comment {
+		margin: 0 0 30px;
+	}
+}
+
+.comment-navigation {
+	margin-top: 40px;
+}
+
+@include media-breakpoint-down(lg) {
+	.comment-list {
+		.vcard {
+			img {
+				width: 50px;
+			}
+		}
+
+		.children,
+		.children .children {
+			padding-left: 20px;
+		}
+
+		.comment-content {
+			margin-left: 80px;
+		}
+	}
+}
+
+@include media-breakpoint-down(sm) {
+
+	.comment-notes,
+	.logged-in-as {
+		margin-bottom: 40px;
+	}
+
+	.comment-form {
+		textarea {
+			height: 120px;
+		}
+	}
+
+	.comment-list {
+		.comment-author {
+			float: none;
+			margin-bottom: 20px;
+		}
+
+		.comment {
+			margin-bottom: 50px;
+
+			&:last-child {
+				margin-bottom: 0;
+			}
+		}
+
+		.comment-header {
+			margin-bottom: 25px;
+		}
+
+		.comment-content {
+			margin-left: 0;
+		}
+
+		.children {
+			margin-top: 50px;
+		}
+
+		.children,
+		.children .children {
+			padding-left: 0;
+			margin-left: 20px;
+		}
+	}
+}

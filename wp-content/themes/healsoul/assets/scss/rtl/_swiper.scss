@@ -1,0 +1,26 @@
+.rtl {
+	.tm-swiper {
+		.swiper-button-prev {
+			right: auto;
+			left: 10px;
+		}
+
+		.swiper-button-next {
+			left: auto;
+			right: 10px;
+		}
+
+		&.nav-style-3,
+		&.nav-style-7 {
+			.swiper-button-prev {
+				right: auto;
+				left: -70px;
+			}
+
+			.swiper-button-next {
+				left: auto;
+				right: -70px;
+			}
+		}
+	}
+}

@@ -1,0 +1,113 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	clear: both;
+	margin-bottom: 25px;
+}
+
+p {
+	margin-bottom: 1em;
+	margin-top: 0;
+}
+
+dfn,
+cite,
+em,
+i {
+	font-style: italic;
+}
+
+address {
+	margin: 0 0 1.5em;
+}
+
+pre {
+	font-size: 15px;
+	overflow: auto;
+	margin-bottom: 1.6em;
+	padding: 1.6em;
+	max-width: 100%;
+	background: $color__background-pre;
+	font-family: $font__pre;
+	line-height: $font__line-height-pre;
+	white-space: pre-wrap; /* css-3 */
+	white-space: -moz-pre-wrap; /* Mozilla, since 1999 */
+	white-space: -pre-wrap; /* Opera 4-6 */
+	white-space: -o-pre-wrap; /* Opera 7 */
+	word-wrap: break-word;
+}
+
+code,
+kbd,
+tt,
+var {
+	font-size: 15px;
+	font-family: $font__code;
+}
+
+code {
+	color: $color__text-body;
+}
+
+abbr,
+acronym {
+	border-bottom: 1px dotted $color__border-abbr;
+	cursor: help;
+}
+
+mark,
+ins {
+	background: #fff9c0;
+	text-decoration: none;
+}
+
+big {
+	font-size: 125%;
+}
+
+blockquote,
+q {
+	quotes: "" "";
+
+	&:before,
+	&:after {
+		content: '';
+	}
+}
+
+blockquote {
+	position: relative;
+	margin: 0;
+	padding: 26px 30px 26px 75px;
+	margin-bottom: 1.5em;
+	border: 2px solid #eee;
+	font-size: 18px;
+	font-weight: 600;
+	color: #223645;
+
+	&:before {
+		position: absolute;
+		top: 50%;
+		left: 25px;
+		transform: translateY(-50%);
+		content: '\f10e';
+		@extend %FontAwesomeSolid;
+		font-size: 26px;
+		font-style: normal;
+	}
+
+	p {
+		margin-bottom: 0;
+	}
+
+	a {
+		text-decoration: underline;
+	}
+}
+
+b, strong {
+	font-weight: bolder;
+}

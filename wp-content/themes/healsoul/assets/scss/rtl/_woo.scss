@@ -1,0 +1,17 @@
+.rtl {
+	.lg-outer .lg-inner {
+		direction: ltr;
+	}
+
+	&.woocommerce {
+		nav.woocommerce-pagination ul li {
+			.prev i.ion-chevron-left:before {
+				content: '\f125';
+			}
+
+			.next i.ion-chevron-right:before {
+				content: '\f124';
+			}
+		}
+	}
+}

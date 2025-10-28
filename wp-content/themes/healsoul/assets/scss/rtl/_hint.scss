@@ -1,0 +1,30 @@
+.rtl {
+	.hint--top:before,
+	.hint--top:after,
+	.hint--bottom:before,
+	.hint--bottom:after {
+		left: auto;
+	}
+
+	.hint--left:before,
+	.hint--left:after {
+		right: auto;
+	}
+
+	.hint--right:before,
+	.hint--right:after {
+		left: auto;
+	}
+
+	.hint--primary.hint--left {
+		&:before {
+			border-left-color: transparent;
+		}
+	}
+
+	.hint--primary.hint--right {
+		&:before {
+			border-right-color: transparent;
+		}
+	}
+}

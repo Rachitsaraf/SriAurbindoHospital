@@ -1,0 +1,21 @@
+.tagcloud {
+	@extend %clearfix;
+	margin: -5px;
+
+	a {
+		display: block;
+		float: left;
+		font-size: 14px !important;
+		background: #ffffff;
+		border: 0;
+		padding: 3px 10px;
+		margin: 5px;
+		color: $color__text-body;
+		box-shadow: 0 5px 8px 0 rgba(0, 0, 0, .08);
+
+		&:hover {
+			color: #fff;
+			box-shadow: none;
+		}
+	}
+}

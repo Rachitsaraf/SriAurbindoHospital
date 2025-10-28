@@ -1,0 +1,14 @@
+VPS ThemeMove
+IP	45.77.71.88	
+SSH	root@45.77.71.88	U+v3FtAh!5T]]UnT
+HTTP Auth	easyengine	Xx80Zr
+SFTP	www-data	TXouA7qfhhDfEPGj
+http://45.77.71.88:22222/db/pma	root	is@123
+
+---
+
+VPS Zooka
+IP	45.76.168.73	
+SFTP	www-data	4T4UYHV{q.bD
+SSH	root@45.76.168.73	7Br.*LT6n37D?]En
+HTTP Auth	easyengine	KHnF4d

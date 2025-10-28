@@ -1,0 +1,7 @@
+.rtl {
+	input[type="url"],
+	input[type="email"],
+	input[type="tel"] {
+		direction: ltr;
+	}
+}

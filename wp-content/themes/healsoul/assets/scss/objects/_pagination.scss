@@ -1,0 +1,166 @@
+.comment-nav-links,
+.page-pagination {
+	padding: 0;
+	font-size: 15px;
+	letter-spacing: 1px;
+	font-weight: 600;
+
+	li {
+		display: inline-block;
+		list-style-type: none;
+
+		span,
+		a {
+			padding: 15px 12px;
+			display: block;
+			text-align: center;
+			color: $color__text-body;
+		}
+
+		.current {
+			color: #fff;
+			background-color: $color__primary;
+			padding: 0;
+			min-width: 38px;
+			height: 38px;
+			text-align: center;
+			line-height: 38px;
+			border-radius: 50%;
+		}
+
+		.dots {
+			background: none;
+			min-width: 20px;
+		}
+
+		.next,
+		.prev {
+			font-size: 13px;
+			font-weight: 600;
+			text-transform: uppercase;
+
+			i {
+				font-size: 10px;
+				font-weight: 700;
+			}
+		}
+
+		.prev {
+			i {
+				margin-right: 8px;
+			}
+		}
+
+		.next {
+			i {
+				margin-left: 8px;
+			}
+		}
+	}
+}
+
+.page-pagination {
+	margin: 40px -12px 0;
+	text-align: center;
+}
+
+.comment-nav-links {
+	ul {
+		padding: 0;
+	}
+}
+
+#comment-nav-above {
+	ul {
+		margin: 50px 0;
+	}
+}
+
+#comment-nav-below {
+	ul {
+		margin: 0 0 74px;
+	}
+}
+
+.page-links {
+	@extend %clearfix;
+	clear: both;
+	padding-top: 30px;
+	margin: 0 -12px;
+	text-align: center;
+
+	> span,
+	> a {
+		display: inline-block;
+		padding: 0;
+		text-align: center;
+		font-weight: 600;
+		font-size: 15px;
+		min-width: 38px;
+		height: 38px;
+		line-height: 38px;
+		border-radius: 50%;
+	}
+
+	> a {
+		color: $color__text-body;
+	}
+
+	a {
+		span {
+			padding: 0 6px;
+		}
+	}
+
+	> span {
+		color: #ffffff;
+		background-color: $color__primary;
+	}
+}
+
+.post-navigation {
+	position: relative;
+}
+
+.nav-links {
+	margin-top: 80px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+
+	.nav-item {
+		width: 45%;
+	}
+
+	.nav-previous {
+		text-align: left;
+	}
+
+	.archive-link {
+		font-size: 24px;
+		font-weight: 500;
+		color: $color__primary;
+	}
+
+	.nav-next {
+		text-align: right;
+	}
+
+	a {
+		display: block;
+		font-size: 18px;
+		line-height: 1.2;
+		font-weight: 700;
+
+		div {
+			@extend %transit2;
+			color: #888;
+			font-size: 13px;
+			font-weight: 700;
+			text-transform: uppercase;
+			letter-spacing: 0.5px;
+			margin-bottom: 16px;
+		}
+	}
+}

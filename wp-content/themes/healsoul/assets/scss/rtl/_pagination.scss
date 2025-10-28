@@ -1,0 +1,12 @@
+.rtl {
+	.comment-nav-links li i,
+	.page-pagination li i {
+		&.fa-chevron-left:before {
+			content: '\f054';
+		}
+
+		&.fa-chevron-right:before {
+			content: '\f053';
+		}
+	}
+}

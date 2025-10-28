@@ -1,0 +1,23 @@
+.rev_slider {
+	iframe {
+		border: 0 !important;
+	}
+}
+
+.rs-module [class^="fa-"]:before,
+.rs-module [class*=" fa-"]:before,
+.rb-modal-wrapper [class^="fa-"]:before,
+.rb-modal-wrapper [class*=" fa-"]:before,
+#rs_overview [class^="fa-"]:before,
+#rs_overview [class*=" fa-"]:before,
+#objectlibrary [class^="fa-"]:before,
+#objectlibrary [class*=" fa-"]:before,
+#waitaminute [class^="fa-"]:before,
+#waitaminute [class*=" fa-"]:before,
+#rs_overview_menu [class^="fa-"]:before,
+#rs_overview_menu [class*=" fa-"]:before,
+#builderView [class^="fa-"]:before,
+#builderView [class*=" fa-"]:before {
+	font-family: "Font Awesome 5 Pro";
+	font-weight: 900;
+}

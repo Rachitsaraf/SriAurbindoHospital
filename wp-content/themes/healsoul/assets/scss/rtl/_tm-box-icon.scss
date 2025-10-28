@@ -1,0 +1,36 @@
+.rtl {
+	.tm-box-icon {
+		.content-wrap {
+			direction: ltr;
+		}
+
+		&.style-3,
+		&.style-4 {
+			&.style-align-right {
+				.content-inner {
+					direction: rtl;
+				}
+
+				.icon {
+					margin-right: 0;
+					margin-left: 35px;
+				}
+
+				.image {
+					margin-right: 0;
+					margin-left: 20px;
+				}
+			}
+
+			.icon {
+				margin-left: 0;
+				margin-right: 35px;
+			}
+
+			.image {
+				margin-left: 0;
+				margin-right: 20px;
+			}
+		}
+	}
+}

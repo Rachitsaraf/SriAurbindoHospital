@@ -1,0 +1,17 @@
+.rtl {
+	.tm-service {
+		&.style-01,
+		&.style-02 {
+			.post-read-more .btn-icon:before {
+				content: "\f30a";
+			}
+		}
+
+		&.style-05,
+		&.style-06 {
+			.post-read-more .btn-icon:before {
+				content: "\f100";
+			}
+		}
+	}
+}

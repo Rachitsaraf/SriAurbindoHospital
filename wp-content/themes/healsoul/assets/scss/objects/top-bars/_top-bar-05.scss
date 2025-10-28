@@ -1,0 +1,23 @@
+.top-bar-05,
+.top-bar-11 {
+	.top-bar-wrap {
+		height: 100%;
+	}
+
+	.top-bar-text {
+		width: 100%;
+		text-align: center;
+
+		span {
+			margin-right: 5px;
+		}
+
+	}
+}
+
+@include media-breakpoint-down(md) {
+	.top-bar-05,
+	.top-bar-11 {
+		display: none;
+	}
+}

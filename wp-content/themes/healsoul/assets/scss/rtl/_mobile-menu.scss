@@ -1,0 +1,11 @@
+.rtl {
+	.page-mobile-main-menu {
+		.menu-item-wrap {
+			text-align: right;
+		}
+
+		.toggle-sub-menu:after {
+			content: "\f053";
+		}
+	}
+}

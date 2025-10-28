@@ -1,0 +1,632 @@
+.widget {
+	+ .widget {
+		margin-top: 70px;
+	}
+}
+
+.page-sidebar-content {
+	select {
+		background-color: #fff;
+		border-color: #fff;
+	}
+
+	.tm-contact-form-7 {
+		select {
+			background-color: #ECEFF3;
+		}
+	}
+}
+
+.page-sidebar {
+	.page-sidebar-content {
+		position: relative;
+		background: #fff9f7;
+		padding: 110px 0 110px 30px;
+		height: 100%;
+
+		&:after {
+			content: '';
+			background-color: #fff9f7;
+			position: absolute;
+			width: 1000px;
+			height: 100%;
+			z-index: -1;
+		}
+
+		.widget-title {
+			position: relative;
+			font-size: 26px;
+			border: 0;
+			padding-bottom: 10px;
+			margin-bottom: 40px;
+			text-align: center;
+
+			&:after {
+				content: '';
+				position: absolute;
+				bottom: 0;
+				left: 50%;
+				margin-left: -40px;
+				width: 80px;
+				height: 2px;
+				background-color: $color__primary;
+			}
+		}
+	}
+
+	&.page-sidebar-left {
+		.page-sidebar-content {
+			padding: 110px 30px 110px 0;
+
+			&:after {
+				top: 0;
+				right: 100%;
+			}
+
+			@include media-breakpoint-down(md) {
+				padding: 110px 0;
+				&:before {
+					content: '';
+					background-color: #fff9f7;
+					position: absolute;
+					width: 1000px;
+					height: 100%;
+					z-index: -1;
+					top: 0;
+					left: 100%;
+				}
+			}
+		}
+	}
+
+	&.page-sidebar-right {
+		.page-sidebar-content {
+			padding: 110px 0 110px 30px;
+
+			&:after {
+				top: 0;
+				left: 100%;
+			}
+
+			@include media-breakpoint-down(md) {
+				padding: 110px 0;
+				&:before {
+					content: '';
+					background-color: #fff9f7;
+					position: absolute;
+					width: 1000px;
+					height: 100%;
+					z-index: -1;
+					top: 0;
+					right: 100%;
+				}
+			}
+		}
+	}
+
+	.page-sidebar-special {
+		margin-top: 40px;
+	}
+
+	.page-sidebar-inner {
+		height: 100%;
+	}
+
+	.widget_pages,
+	.widget_nav_menu,
+	.insight-core-bmw {
+
+		ul {
+			ul {
+				> li {
+					> a {
+						padding-left: 35px;
+					}
+
+					ul {
+						> li {
+							> a {
+								padding-left: 45px;
+							}
+						}
+
+						ul {
+							> li {
+								> a {
+									padding-left: 55px;
+								}
+							}
+
+							ul {
+								> li {
+									> a {
+										padding-left: 65px;
+									}
+								}
+
+								ul {
+									> li {
+										> a {
+											padding-left: 75px;
+										}
+									}
+
+									ul {
+										> li {
+											> a {
+												padding-left: 85px;
+											}
+										}
+
+										ul {
+											> li {
+												> a {
+													padding-left: 95px;
+												}
+											}
+
+											ul {
+												> li {
+													> a {
+														padding-left: 105px;
+													}
+												}
+
+												ul {
+													> li {
+														> a {
+															padding-left: 115px;
+														}
+													}
+
+													ul {
+														> li {
+															> a {
+																padding-left: 125px;
+															}
+														}
+													}
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+
+		> ul {
+			border: 0;
+			overflow: hidden;
+
+			> li {
+				background: #fff;
+				padding: 0;
+			}
+		}
+
+		li {
+			border: 0;
+			background: #fff;
+
+			+ li {
+				> a {
+					border-top: 1px solid #eee;
+				}
+			}
+
+			ul {
+				border-top: 1px solid #eee;
+			}
+		}
+
+		a:hover,
+		.current-menu-item > a {
+			color: #fff;
+		}
+
+		.menu {
+			overflow: hidden;
+
+			> li {
+				&:first-child {
+					> a {
+						border: 0;
+					}
+				}
+			}
+		}
+	}
+
+	.tm-button {
+		text-overflow: ellipsis;
+	}
+}
+
+.widget_text {
+	font-size: 16px;
+}
+
+@media (max-width: 1199px) {
+	.wpb_widgetised_column {
+		padding: 0 !important;
+
+		.wpb_wrapper {
+			padding: 50px 30px;
+			background: #fff;
+			max-width: 100%;
+
+			&:after {
+				display: none;
+			}
+		}
+	}
+}
+
+.page-footer {
+	font-size: 15px;
+	line-height: 1.66;
+
+	.widgettitle,
+	.tm-mailchimp-form .title {
+		line-height: 1.4;
+		font-weight: 700;
+		font-size: 14px;
+		text-transform: uppercase;
+		letter-spacing: 0.5px;
+		margin-bottom: 30px;
+		border-bottom: 1px solid transparent;
+	}
+
+	.tm-mailchimp-form {
+		.title {
+			line-height: 1.4;
+			font-weight: 700;
+			font-size: 14px;
+			text-transform: uppercase;
+			letter-spacing: 0.5px;
+			margin-bottom: 30px;
+		}
+	}
+
+	.widget_nav_menu,
+	.insight-core-bmw {
+		li {
+			margin-bottom: 3px;
+			padding: 0;
+			border: 0;
+		}
+
+		a {
+			&:hover {
+				text-decoration: underline;
+			}
+		}
+	}
+
+	.widget_recent_entries,
+	.widget_recent_comments,
+	.widget_archive,
+	.widget_categories,
+	.widget_product_categories,
+	.widget_meta,
+	.widget_rss,
+	.widget_pages {
+		> ul {
+			> li {
+				border-bottom: 0;
+				padding: 0;
+			}
+		}
+	}
+
+	.widget_archive,
+	.widget_meta,
+	.widget_pages,
+	.widget_nav_menu,
+	.insight-core-bmw {
+		li {
+
+			a {
+				padding: 7px 0;
+			}
+		}
+	}
+}
+
+.widget_recent_entries,
+.widget_recent_comments,
+.widget_archive,
+.widget_categories,
+.widget_product_categories,
+.widget_meta,
+.widget_rss,
+.widget_pages,
+.widget_nav_menu,
+.insight-core-bmw {
+	ul {
+		margin: 0;
+		padding: 0;
+	}
+
+	li {
+		@extend %transit;
+		display: block;
+		margin: 0;
+		padding: 12px 0;
+		border-bottom: 1px solid #f3f3f3;
+		list-style-type: none;
+
+		&:last-child {
+			margin-bottom: 0;
+		}
+
+		a {
+			display: block;
+		}
+	}
+}
+
+.widget_meta {
+	li {
+		padding: 0;
+
+		a {
+			padding: 12px 0;
+		}
+	}
+}
+
+.widget_pages,
+.widget_nav_menu,
+.insight-core-bmw {
+	a:empty {
+		display: none;
+	}
+
+	ul {
+		ul {
+			> li {
+				> a {
+					padding-left: 10px;
+				}
+
+				ul {
+					> li {
+						> a {
+							padding-left: 20px;
+						}
+					}
+
+					ul {
+						> li {
+							> a {
+								padding-left: 30px;
+							}
+						}
+
+						ul {
+							> li {
+								> a {
+									padding-left: 40px;
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+	li {
+		margin: 0;
+		padding: 0;
+	}
+
+	a {
+		padding: 13px 25px;
+		font-size: inherit;
+		color: inherit;
+	}
+
+	.current-menu-item {
+		a {
+			color: #fff;
+		}
+	}
+}
+
+.widget_archive,
+.widget_categories,
+.widget_product_categories {
+	li {
+		border: 0;
+	}
+
+	> ul {
+		border: 0;
+		overflow: hidden;
+
+		> li {
+			margin: -1px -1px 0;
+			background: #fff;
+			padding: 0;
+
+			+ li {
+				> a {
+					border-top: 1px solid #eee;
+				}
+			}
+		}
+	}
+
+	a:hover,
+	.current-cat > a {
+		color: #fff !important;
+	}
+
+	a {
+		position: relative;
+		display: block;
+		padding: 12px 50px 12px 35px;
+		font-size: inherit;
+		color: inherit;
+	}
+
+	.count {
+		position: absolute;
+		top: 50%;
+		right: 20px;
+		float: right;
+		font-size: 11px;
+		font-weight: 600;
+		border-radius: 100%;
+		line-height: 1;
+		color: #fff;
+		padding: 5px;
+		min-width: 22px;
+		text-align: center;
+		transform: translateY(-50%);
+	}
+
+	.children {
+		padding: 0 !important;
+
+		li {
+			padding: 0;
+			border-top: 1px solid #eee;
+			border-bottom: 0;
+		}
+
+		a {
+			padding-left: 50px;
+		}
+
+		.children {
+			a {
+				padding-left: 60px;
+			}
+		}
+	}
+}
+
+.widget_rss {
+	.rssSummary {
+		margin: 5px 0;
+	}
+}
+
+.widget_recent_comments {
+	.comment-author-link {
+		position: relative;
+		padding-left: 24px;
+
+		&:before {
+			position: absolute;
+			top: 50%;
+			left: 0;
+			content: '\f11d';
+			font-family: Ionicons;
+			font-size: 18px;
+			line-height: 0;
+			transform: translate(0, -50%);
+		}
+	}
+
+	.recentcomments {
+		@extend %clearfix;
+
+		span {
+			display: inline-block;
+		}
+
+		a {
+			display: inline-block !important;
+			word-break: break-all !important;
+		}
+	}
+}
+
+.widget_recent_entries {
+	a {
+		font-weight: 500;
+		line-height: 1.44;
+	}
+
+	.post-date {
+		position: relative;
+		display: block;
+		font-size: 15px;
+		font-weight: 500;
+		padding-left: 25px;
+		margin-top: 17px;
+
+		&:before {
+			position: absolute;
+			top: 50%;
+			left: 0;
+			transform: translate(0, -50%);
+			font-family: Ionicons;
+			font-size: 18px;
+			content: '\f2d1';
+		}
+	}
+}
+
+@include media-breakpoint-down(md) {
+	.page-content {
+		.widget {
+			+ .widget {
+				margin: 50px 0 0;
+			}
+		}
+
+		.widget-title,
+		.widgettitle {
+			font-size: 24px;
+		}
+	}
+}
+
+// Page sidebar canvas
+.page-off-canvas-sidebar {
+	.widget-title {
+		display: inline-block;
+		font-size: 16px;
+		font-weight: 600;
+		letter-spacing: 1px;
+		padding-bottom: 5px;
+		margin-bottom: 40px;
+		position: relative;
+		text-transform: uppercase;
+
+		&:after {
+			display: inline-block;
+			position: absolute;
+			bottom: 0;
+			left: 0;
+			content: '';
+			width: 100%;
+			height: 2px;
+		}
+	}
+
+	.widget_pages,
+	.widget_nav_menu,
+	.insight-core-bmw {
+		li {
+			border: 0;
+		}
+
+		a {
+			padding: 10px 0;
+			border: 0;
+			color: $color__text-body;
+			font-weight: 400;
+			background-color: transparent;
+		}
+	}
+}

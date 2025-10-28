@@ -1,0 +1,48 @@
+.top-bar-08 {
+	.top-bar-wrap {
+		height: 100%;
+	}
+
+	.top-bar-left {
+		flex-grow: 1;
+	}
+
+	.top-bar-right {
+		flex-shrink: 0;
+		display: flex;
+		align-items: center;
+		justify-content: flex-end;
+
+		> div {
+			padding-left: 30px;
+		}
+
+		.top-bar-social-network {
+			margin: 0 -13px;
+		}
+	}
+
+	.top-bar-social-network {
+		@extend %clearfix;
+
+		.social-link {
+			padding: 2px 13px;
+			float: left;
+			text-align: center;
+			font-size: 16px;
+		}
+	}
+
+	.top-bar-button {
+		.tm-button {
+			height: 45px;
+			line-height: 41px;
+		}
+	}
+}
+
+@include media-breakpoint-down(md) {
+	.top-bar-08 {
+		display: none;
+	}
+}

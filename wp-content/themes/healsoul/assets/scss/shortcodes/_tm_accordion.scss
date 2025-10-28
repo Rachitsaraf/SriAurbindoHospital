@@ -1,0 +1,245 @@
+.tm-accordion {
+
+	.accordion-title-wrapper {
+		cursor: pointer;
+	}
+
+	.accordion-title {
+		@extend %transit2;
+		margin-bottom: 0;
+	}
+
+	.accordion-content {
+		display: none;
+	}
+
+	&.style-1 {
+		.accordion-section {
+			border: 1px solid #ddd;
+			background-color: #f7f7f7;
+
+			+ .accordion-section {
+				margin-top: 30px;
+			}
+		}
+
+		.accordion-title {
+			position: relative;
+			font-size: 18px;
+			background-color: #f7f7f7;
+			font-weight: 600;
+			line-height: 1.2;
+			padding: 15px 50px 15px 25px;
+
+			&:before {
+				content: '';
+				width: 3px;
+				height: 0;
+				background-color: red;
+				position: absolute;
+				top: 0;
+				left: 0;
+				@extend %transit;
+			}
+		}
+
+		.accordion-content {
+			background-color: #fff;
+			border-top: 1px solid #ddd;
+		}
+
+		.title-prefix {
+			font-size: 26px;
+			font-weight: 600;
+			color: $color__primary;
+			margin-right: 15px;
+		}
+
+		.accordion-icon {
+			position: absolute;
+			top: 50%;
+			right: 20px;
+			transform: translateY(-50%);
+			font-weight: 500;
+			color: #bbb;
+
+			&:before {
+				position: absolute;
+				top: 50%;
+				right: 0;
+				transform: translateY(-50%);
+				font-size: 24px;
+				content: '\f055';
+				@extend %FontAwesomeLight;
+
+			}
+		}
+
+		.active {
+			.accordion-icon {
+				&:before {
+					content: '\f056';
+				}
+			}
+		}
+
+		.accordion-title-wrapper:hover,
+		.active {
+			.accordion-title {
+				&:before {
+					height: 100%;
+				}
+			}
+		}
+
+		.accordion-content {
+			padding: 26px 35px 43px;
+		}
+	}
+
+	&.style-2 {
+		.accordion-section {
+			+ .accordion-section {
+				margin-top: 10px;
+			}
+		}
+
+		.accordion-title {
+			position: relative;
+			font-size: 18px;
+			font-weight: 600;
+			line-height: 1.2;
+			padding: 5px 0;
+			display: inline-block;
+			border-bottom: 3px solid transparent;
+			color: $color__text-body;
+
+			&:after {
+				content: '';
+				width: 0;
+				height: 2px;
+				bottom: -3px;
+				position: absolute;
+				left: auto;
+				right: 0;
+				z-index: -1;
+				transition: width .6s cubic-bezier(.25, .8, .25, 1) 0s;
+			}
+		}
+
+		.title-prefix {
+			font-size: 26px;
+			font-weight: 600;
+			color: $color__primary;
+			margin-right: 15px;
+		}
+
+		.accordion-title-wrapper {
+			&:hover {
+				.accordion-title {
+					&:after {
+						width: 100%;
+						left: 0;
+						right: auto;
+					}
+				}
+			}
+		}
+
+		.accordion-title-wrapper:hover,
+		.active {
+			.accordion-title {
+				color: $color__secondary;
+
+				&:after {
+					width: 100%;
+				}
+			}
+		}
+
+		.accordion-content {
+			padding: 30px 0 30px;
+		}
+	}
+
+	&.style-3 {
+		.accordion-section {
+			background: #ffffff;
+			box-shadow: 0 0 20px rgba(0, 0, 0, .06);
+
+			&.active {
+				box-shadow: 0 20px 20px rgba(0, 0, 0, .06);
+
+				.accordion-icon {
+					color: #fff;
+				}
+			}
+
+			+ .accordion-section {
+				margin-top: 30px;
+			}
+		}
+
+		.accordion-title {
+			position: relative;
+			font-size: 18px;
+			font-weight: 600;
+			line-height: 1.2;
+			padding: 15px 50px 15px 25px;
+
+			&:hover {
+				color: #ffffff;
+
+				span {
+					color: #fff;
+				}
+			}
+		}
+
+		.title-prefix {
+			font-size: 26px;
+			font-weight: 600;
+			color: $color__primary;
+			@extend %transit;
+			margin-right: 15px;
+		}
+
+		.accordion-icon {
+			position: absolute;
+			top: 50%;
+			right: 20px;
+			transform: translateY(-50%);
+			font-weight: 500;
+			color: #bbb;
+
+			&:before {
+				position: absolute;
+				top: 50%;
+				right: 0;
+				transform: translateY(-50%);
+				font-size: 24px;
+				content: '\f055';
+				@extend %FontAwesomeLight;
+			}
+		}
+
+		.active {
+			.accordion-icon {
+				&:before {
+					content: '\f056';
+				}
+			}
+		}
+
+		.accordion-title-wrapper:hover,
+		.active {
+			.accordion-title {
+				color: #ffffff;
+			}
+		}
+
+		.accordion-content {
+			padding: 26px 35px 43px;
+		}
+	}
+}

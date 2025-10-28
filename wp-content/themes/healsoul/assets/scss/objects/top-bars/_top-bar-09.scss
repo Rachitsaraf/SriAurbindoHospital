@@ -1,0 +1,16 @@
+.top-bar-09 {
+	.top-bar-text {
+		a {
+			display: inline-block;
+		}
+	}
+}
+
+@include media-breakpoint-down(sm) {
+	.top-bar-09 {
+		.top-bar-wrap.top-bar-right {
+			justify-content: flex-start;
+		}
+	}
+}
+

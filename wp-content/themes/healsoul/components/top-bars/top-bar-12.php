@@ -1,0 +1,20 @@
+<?php
+$text = Healsoul::setting( 'top_bar_style_12_text' );
+?>
+<div <?php Healsoul::top_bar_class(); ?>>
+	<div class="container-fluid">
+		<div class="row">
+			<div class="col-md-12">
+				<div class="top-bar-wrap">
+					<div class="top-bar-left">
+						<?php echo '<div class="top-bar-text-wrap"><div class="top-bar-text">' . $text . '</div></div>' ?>
+					</div>
+
+					<div class="top-bar-right">
+						<?php Healsoul_Templates::top_bar_info(); ?>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>

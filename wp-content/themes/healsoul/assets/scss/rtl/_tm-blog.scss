@@ -1,0 +1,11 @@
+.rtl {
+	.tm-blog {
+		&.style-list {
+			.post-read-more {
+				i.fa-chevron-double-right:before {
+					content: "\f323";
+				}
+			}
+		}
+	}
+}

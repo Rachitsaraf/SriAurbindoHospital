@@ -1,0 +1,28 @@
+.single-case_study {
+
+	.page-main-content {
+		position: relative;
+		min-height: 1px;
+		padding-left: .9375rem;
+		padding-right: .9375rem;
+		width: 100%;
+	}
+
+	.entry-header {
+		border-bottom: 1px dashed #D4D2D2;
+		padding-bottom: 26px;
+		margin-bottom: 40px;
+	}
+
+	.entry-title {
+		font-size: 36px;
+		margin-bottom: 10px;
+	}
+
+	.post-categories {
+		a {
+			font-size: 16px;
+			font-weight: 600;
+		}
+	}
+}

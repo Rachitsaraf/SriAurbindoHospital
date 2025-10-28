@@ -1,0 +1,123 @@
+// Wishlist
+.woosw-popup {
+    .woosw-popup-inner {
+        .woosw-popup-content {
+            max-width: 570px;
+
+            .woosw-popup-content-top {
+                .woosw-popup-close {
+
+                }
+            }
+
+            .woosw-popup-content-mid table.woosw-items .woosw-item .woosw-item--remove {
+                padding: 0 !important;
+
+                > span {
+                    width: 30px !important;
+                    height: 30px !important;
+
+                    &:before {
+                        font-family: 'Ionicons' !important;
+                        content: '\f2d7' !important;
+                    }
+                }
+            }
+        }
+    }
+
+    .woosw-item--add {
+        min-width: 140px;
+
+        .added_to_cart {
+            display: block;
+        }
+    }
+
+    .woosw-popup-content {
+        .button {
+            height: 50px !important;
+            line-height: 50px !important;
+            text-transform: uppercase;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+    }
+
+    .woosw-page {
+        font-weight: 700;
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    .woosw-continue {
+        @extend %transit2;
+        font-weight: 700;
+        letter-spacing: 1px;
+        font-size: 13px;
+    }
+}
+
+// Quick View
+#woosq-popup {
+    .slick-slider {
+        .slick-arrow {
+            border: none;
+        }
+    }
+}
+
+// Compare
+.woosc-area {
+    .woosc-inner {
+        .woosc-table .woosc-table-inner {
+            border-radius: 0 !important;
+        }
+
+        .woosc-bar {
+            .woosc-bar-btn, .woosc-bar-item, .woosc-bar-item img {
+                border-radius: 0 !important;
+            }
+        }
+    }
+}
+
+.woosc-quick-table {
+    margin-top: 60px;
+
+    > h2 {
+        font-size: 30px;
+        margin-bottom: 50px;
+    }
+
+    .woosc_table {
+        tr {
+            th, td {
+                max-width: 300px;
+
+                &:nth-child(2) {
+                    z-index: 2;
+                }
+
+            }
+        }
+
+        .woocommerce-product-attributes {
+            table-layout: fixed;
+
+            tr {
+                th, td {
+                    &:nth-child(2) {
+                        z-index: 1;
+                    }
+                }
+            }
+        }
+
+        .stock.out-of-stock {
+            padding: 0 0 0 20px;
+            display: inline-block;
+        }
+    }
+}

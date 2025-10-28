@@ -1,0 +1,11 @@
+.rtl {
+	.insight_core_breadcrumb {
+		li {
+			+ li {
+				&:after {
+					content: '\f053';
+				}
+			}
+		}
+	}
+}

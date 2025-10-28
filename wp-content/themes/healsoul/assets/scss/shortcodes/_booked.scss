@@ -1,0 +1,22 @@
+body {
+	table.booked-calendar {
+		th {
+			.monthName {
+				font-weight: 600;
+			}
+		}
+
+		td.today {
+			.date {
+				span {
+					border: 2px solid $color__primary;
+				}
+			}
+		}
+	}
+
+	.booked-modal button.cancel,
+	.booked-modal button.cancel:hover {
+		border: 0;
+	}
+}
